@@ -1,5 +1,6 @@
-On LocalBooru, sometimes you want to do some operations with tags, such as excluding a certain tag, wanting to search more than one topic, and so on.
+On LocalBooru, sometimes you want to do some operations with tags, such as excluding a certain tag, wanting to search more than one topic, checking an image's sources, and so on.
 
+# Modifiers
 There are modifiers that can make your search more specific:
 
 `1boy chibi white_hair` - Search for images that contain both `1boy`, `chibi` and `white_hair` tags  
