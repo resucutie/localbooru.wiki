@@ -1,5 +1,3 @@
-# Ratings
-
 LocalBooru contains a rating system which the user can identify how acceptable is the content. Useful if you want to filter NSFW content on your booru
 You can filter them with the [metatag](Searching#Metatags) `rating`.
 

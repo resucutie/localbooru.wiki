@@ -1,4 +1,3 @@
-# Basics of searching
 On LocalBooru, sometimes you want to do some operations with tags, such as excluding a certain tag, wanting to search more than one topic, and so on.
 
 There are modifiers that can make your search more specific:
@@ -7,7 +6,7 @@ There are modifiers that can make your search more specific:
 `1boy -chibi white_hair` - Search for images that contain both `1boy` and `white_hair` tags, but not `chibi`  
 `1boy +chibi white_hair` - Search for images that contain both `1boy` and `white_hair` tags, but also search for images that contain `chibi`, meaning it won't exclude search results that contain `chibi` but will exclude those who doesn't have `1boy` or `white_hair`  
 
-## Metatags
+# Metatags
 Sometimes you want to search more precise features about the image, such as rating, the image ID or source, for example.
 
 The common syntax for those is `selector:value`, and they can work with modifiers
@@ -20,7 +19,7 @@ The common syntax for those is `selector:value`, and they can work with modifier
 | `file`   | Searches for a file name                   | Wildcard                                                     | `file:image_*`                                               |                                                              |
 | `source` | Searches for images with a specific source | `none` or Wildcard of the host URL                           | `chibi source:none` `source:twitter.com +source:x.com` `source:*discord.com` | Searching for a full URL won't work, a.k.a. `source:https://twitter.com/ShiroinuHasaki/*` will not give any results |
 
-### Range
+## Range
 
 Range is a type of value where it can search for a range of values, or only one value.
 
@@ -30,7 +29,7 @@ Range is a type of value where it can search for a range of values, or only one 
 `id:>3 +id:3` - Includes only elements below 3, including 3  
 `id:<3` - Includes only elements above 3, excluding 3  
 
-### Wildcard
+## Wildcard
 
 Wildcard is a type of value where it can search  any character after a specific value. `?` includes every character at a position
 
