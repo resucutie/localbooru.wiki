@@ -5,7 +5,7 @@ There are modifiers that can make your search more specific:
 
 `1boy chibi white_hair` - Search for images that contain both `1boy`, `chibi` and `white_hair` tags  
 `1boy -chibi white_hair` - Search for images that contain both `1boy` and `white_hair` tags, but not `chibi`  
-`1boy +chibi white_hair` - Search for images that contain both `1boy` and `white_hair` tags, but also search for images that contain `chibi`, meaning it won't exclude search results that contain `chibi` but not `1boy` or `white_hair`  
+`1boy +chibi white_hair` - Search for images that contain both `1boy` and `white_hair` tags, but also search for images that contain `chibi`, meaning it won't exclude search results that contain `chibi` but will exclude those who doesn't have `1boy` or `white_hair`  
 
 ## Metatags
 Sometimes you want to search more precise features about the image, such as rating, the image ID or source, for example.
