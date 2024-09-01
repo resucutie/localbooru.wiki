@@ -85,7 +85,9 @@ Type: String
 Present since: 1.0.0  
 Required
 
-The name of the file that's referring to
+The name of the file that's referring to. It is assumed that the file is on `files/`
+
+Example: `a.png`
 
 ### `tags`
 Type: String  
@@ -113,3 +115,9 @@ Type: Array<[ImageID](#type-imageid)>
 Present since: 1.5.0
 
 ID of images that corelate with eachother
+
+### `note`
+Type: String
+Present since: 1.5.0
+
+A note to add with the message. It is expected that this property does not stay empty
