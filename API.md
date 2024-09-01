@@ -8,7 +8,7 @@ booru/
 │  ├─ a.png
 │  ├─ b.png
 │  ├─ c.png
-├─ thumbnails/ (optional)
+├─ thumbnails/ (only used by LocalBooru's app)
 │  ├─ a.png
 │  ├─ b.png
 │  ├─ c.png
@@ -21,14 +21,14 @@ The repoinfo.json contains all of the metadata information about the whole booru
 ## Structure
 
 ### `files`
-Type: Array<"[Image](#type-image)">  
+Type: Array<[Image](#type-image)>  
 Present since: 1.0.0  
 Required
 
 It contains the metadata of all images
 
 ### `specificTags`
-Type: Object<"String", Array<"String">>  
+Type: Object<String, Array<String>>  
 Present since: 1.2.0  
 Required
 
@@ -103,13 +103,13 @@ Present since: 1.4.0
 Sets the rating of the image. If not given, [the rating "none"](Ratings#-none-ratingnone) should be assumed when the field is not given
 
 ### `sources`
-Type: Array<"String">  
+Type: Array<String>  
 Present since: 1.0.0  
 
 Array of URLs that the image comes from
 
 ### `related`
-Type: Array<"[ImageID](#type-imageid)">  
+Type: Array<[ImageID](#type-imageid)>  
 Present since: 1.5.0
 
 ID of images that corelate with eachother
