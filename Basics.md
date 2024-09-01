@@ -2,19 +2,23 @@ LocalBooru is an image board application where images are stored and searched us
 
 # Creating a booru
 When starting up, the first thing that will appear is this screen. It asks if you want to select an existing booru or create a new one.
-![](/assets/start_screen.png)
+![start_screen](https://github.com/user-attachments/assets/0a890945-7203-4d7d-8ad5-7762d22bdc6a)
 
 A booru, for LocalBooru, is essentially a folder structured in a way that they can work with. It always contains a `repoinfo.json` file and a `files` folder, and those are automatically set up when creating a booru folder
 
 To create one, select "Create a new one", create a folder where it will be your booru, and select the created folder
-![](/assets/creation.mp4)
+
+https://github.com/user-attachments/assets/dea770c6-0a3a-4560-bc27-524f5470097a
 
 # Adding an image
 You can add an image by pressing the "Add Image" button on the sidebar or on the top header
-![](/assets/add_button.png)
+
+![add_button](https://github.com/user-attachments/assets/8b6655a7-fa55-48cd-b0a7-82b1bb2d8802)
 
 You'll see this screen, that will be where you'll add your image
-![](/assets/add_screen.png)
+
+![add_screen](https://github.com/user-attachments/assets/ed29a67b-34c2-46e4-917b-5155a8968061)
+
 
 By hitting the big plus button, you can select the image to be added
 
@@ -26,9 +30,8 @@ Below that there's the [rating](Ratings) field, which contains information about
 You can also attach sources to your image, informing where you obtained it
 
 And the last field shows related images to your image, basically similar to the parent/child system on image boards. Useful if there's alternatives version of an image
-![alt text](/assets/add_screen_filled_example.png)
 
-When done, click the "Done" button to add
+When done, click the "Done" or checkmark button on the top right to add the image to your collection
 
 ## Auto-import
 
