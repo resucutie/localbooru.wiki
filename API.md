@@ -63,15 +63,32 @@ This example shows that when the tags `unknown_artist sylveon umbreon pokemon po
 }
 ```
 
+### `collections`
+Type: Array<[Collection](#type-collection)>  
+Present since: 1.6.0-prerelease1  
+Required
+
+Collections are sets of orderned images that contains a name
 
 ## Type: ImageID
-Is just a string with an integer representing an image ID
+Type: String
+
+Is just a string with an integer representing an image ID. It has to follow the order of the array that's storing the file
+
+## Type: CollectionID
+Type: String
+
+Is just a string with an integer representing an collection ID. It has to follow the order of the array that's storing the collection
 
 ## Type: Rating
-Is a string where it contains 4 possible values: `safe`, `questionable`, `explicit`, `illegal`. The `none` value does not exist
+Type: `"safe"` | `"questionable"` | `"explicit"` | `"illegal"`
+
+It contains 4 possible values: `safe`, `questionable`, `explicit`, `illegal`. The `none` value does not exist
 
 ## Type: Image
-Is an object containing image metadata
+Type: Object
+
+Is an object containing the image metadata
 
 ### `id`
 Type: [ImageID](#type-imageid)  
@@ -121,3 +138,29 @@ Type: String
 Present since: 1.5.0
 
 A note to add with the message. It is expected that this property does not stay empty
+
+## Type: Collection
+Type: Object
+
+It is an object containing information about a collection
+
+### `id`
+Type: [CollectionID](#type-collectionid)
+Present since: 1.6.0-prerelease1  
+Required
+
+The ID of the collection
+
+### `pages`
+Type: Array<[ImageID](#type-imageid)>
+Present since: 1.6.0-prerelease1  
+Required
+
+The images that the collection holds
+
+### `name`
+Type: String
+Present since: 1.6.0-prerelease1  
+Required
+
+The name of the collection
