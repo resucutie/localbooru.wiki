@@ -1,111 +1,18 @@
-This is a place where it lists everything that the autoimport supports
+LocalBooru can import images from a variety of services while tagging them as much as possible. Its importing system is made in a way that it can automatically detect which service it is dealing with, including selfhosting options.
 
-## Danbooru 2
-Sites: `*.donmai.us`  
-Imports using APIs
-
-- [x] Artist tags
-- [x] Character tags
-- [x] Copyright tags
-- [x] Species tags
-- [x] General tags
-- [x] Sources
-- [ ] Ratings
-
-## Danbooru 1
-Sites: `behoimi.org` `konachan.com` `yande.re`  
-Imports using APIs
-
-- [x] Artist tags
-- [x] Character tags
-- [x] Copyright tags
-- [x] Species tags
-- [x] General tags
-- [x] Sources
-- [ ] Ratings
-
-## e926/e621
-Sites: `e621.net` `e926.net`  
-Imports using APIs
-
-- [x] Artist tags
-- [x] Character tags
-- [x] Copyright tags
-- [x] Species tags
-- [x] General tags
-- [x] Sources
-- [ ] Ratings
-
-## Gelbooru 0.2.5
-Sites: `gelbooru.com`  
-Imported using APIs
-
-- [x] Artist tags
-- [x] Character tags
-- [x] Copyright tags
-- [x] Species tags
-- [x] General tags
-- [x] Sources
-- [ ] Ratings
-
-## Gelbooru 0.2.0
-Sites: `behoimi.org` `konachan.com` `yande.re`  
-Imported using APIs and web scraping
-
-- [x] Artist tags
-- [x] Character tags
-- [x] Copyright tags
-- [x] Species tags
-- [x] General tags
-- [x] Sources
-- [ ] Ratings
-
-## Twitter
-Sites: `twitter.com` `x.com` `fxtwitter.com` `fivx.com`  
-Imported using `fxtwitter.com` due to requirement of having API keys
-
-- [x] Artist tags
-- [ ] Character tags
-- [ ] Copyright tags
-- [ ] Species tags
-- [ ] General tags
-- [x] Sources
-- [ ] Ratings
-
-## FurAffinity
-Sites: `furaffinity.net`  
-Imported using `fxraffinity.net` due to lack of APIs, and cannot webscrape due to login requirement for NSFW posts
-
-- [x] Artist tags
-- [ ] Character tags
-- [ ] Copyright tags
-- [ ] Species tags
-- [ ] General tags
-- [x] Sources
-- [ ] Ratings
-
-## Deviantart
-Sites: `deviantart.com` `fav.me`  
-Imported using [DeviantArt's oEmbed API](https://www.deviantart.com/developers/oembed)
-
-- [x] Artist tags
-- [ ] Character tags
-- [ ] Copyright tags
-- [ ] Species tags
-- [ ] General tags
-- [x] Sources
-- [ ] Ratings
-
-## Any URL
-Will default if the URL provides a valid image when inserted
-
-- [ ] Artist tags
-- [ ] Character tags
-- [ ] Copyright tags
-- [ ] Species tags
-- [ ] General tags
-- [x] Sources
-- [ ] Ratings
+| Service                                                        | Popular websites                                 | General tags | Artist tags | Character tags | Copyright tags | Species tags | Sources | Ratings | Collections | Use of a third party extractor                                 |
+|----------------------------------------------------------------|--------------------------------------------------|--------------|-------------|----------------|----------------|--------------|---------|---------|-------------|----------------------------------------------------------------|
+| [Danbooru "2"](https://github.com/danbooru/danbooru)           | `dabooru.donmai.us`                              | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       |         | ✅           |                                                                |
+| Danbooru "1"/[Moebooru](https://github.com/moebooru/moebooru)  | `behoimi.org` `konachan.com` `yande.re`          | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       |         | ✅           |                                                                |
+| [e621](https://github.com/e621ng/e621ng)                       | `e621.net` `e926.net`                            | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       |         | ✅           |                                                                |
+| Gelbooru 0.2.5                                                 | `gelbooru.com`                                   | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       |         |             |                                                                |
+| Gelbooru 0.2.0                                                 | `safebooru.org` `rule34.xxx` `xbooru.com`        | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       |         |             |                                                                |
+| [Philomena](https://github.com/philomena-dev/philomena)        | `derpibooru.org` `ponerpics.org` `ponybooru.org` | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       | ✅       |             |                                                                |
+| [Booru on Rails](https://github.com/derpibooru/booru-on-rails) | `twibooru.org`                                   | ✅            | ✅           | ✅              | ✅              | ✅            | ✅       | ✅       |             |                                                                |
+| [X/Twitter](https://x.com)                                     | `x.com`                                          |              | ✅           |                |                |              | ✅       |         |             | ✅ ([FxTwitter](fxtwitter.com))                                 |
+| [FurAffinity](https://furaffinity.net)                         | `furaffinity.net`                                |              | ✅           |                |                |              | ✅       |         |             | ✅ ([fxraffinity](https://github.com/kheina-com/fxraffinity)) |
+| [DeviantArt](https://www.deviantart.com/)                      | `deviantart.com`                                 |              | ✅           |                |                |              | ✅       |         |             |                                                                |
+| Image URL                                                      |                                                  |              |             |                |                |              | ✅       |         |             |                                                                |
 
 # Planned platforms
 ## Gelbooru 0.1.0
