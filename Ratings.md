@@ -25,6 +25,6 @@ The content contains some form of adult content, such as nudity or gore
 
 ## 👨‍⚖️ Borderline (`rating:borderline`)
 
-The content contains elements that can be related to extreme topics. This is the only tag that there's not a counterpart on most booru sites.
+The content contains elements that can be related to extreme topics. This is the only tag that there's not a counterpart on most booru sites and as such can not be imported.
 
-Note that we do not enforce or give any illegal content, nor we have opinions over legality debates. This tool and tag is provided as-is and it is up to the user to decide how to handle it
+Note that we do not enforce or give any illegal content, nor we have opinions over legality debates. This tool and rating is provided as-is and it is up to the user to decide how to handle it
